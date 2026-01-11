@@ -1,0 +1,7 @@
+{
+  "name": "Kinetic Cube: Hand-Tracked GPU Particles",
+  "description": "A high-performance 3D particle system interactive experience using Three.js and MediaPipe hand tracking. Control 10,000+ particles with hand gestures, pinching, and swipes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
